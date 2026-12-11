@@ -4,7 +4,7 @@
 **Effective date:** October 25, 2026  
 **Last updated:** December 11, 2026
 
-Thank you for playing Sudoku - Offline Puzzle (“the App,” “we,” “us,” or “our”). Your privacy matters to us. This Privacy Policy explains what information the App handles, how it is used, and the choices available to you.
+Thank you for playing Sudoku - Offline Puzzle. Your privacy matters to us. This Privacy Policy explains what information the App handles, how it is used, and the choices available to you.
 
 **In short:** Sudoku gameplay works offline, and your game progress is stored locally on your device. The App uses Google AdMob to display advertisements, which may involve the collection and processing of certain information by Google and its advertising partners.
 
